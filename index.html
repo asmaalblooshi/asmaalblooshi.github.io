@@ -55,6 +55,17 @@
   .pub{margin-bottom:16px}
   .pub .t{font-weight:600}
   .pub .a,.pub .v{font-size:15.5px;color:var(--muted)}
+  .pub2{display:grid;grid-template-columns:44px 1fr;padding:22px 0;border-bottom:1px solid var(--line)}
+  .pub2:first-of-type{border-top:1px solid var(--line)}
+  .pub2 .n{font:14px ui-monospace,Menlo,monospace;color:var(--muted);padding-top:3px}
+  .pub2 .tags{font:600 13px Inter,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+  .pub2 .t{font-size:24px;line-height:1.3;font-weight:600;margin-bottom:10px}
+  .pub2 .a{font:16px/1.6 Inter,sans-serif;color:var(--muted);margin-bottom:10px}
+  .pub2 .a strong{color:var(--ink)}
+  .pub2 .meta{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+  .badge{font:600 13px ui-monospace,Menlo,monospace;letter-spacing:1px;color:#e8c26a;background:rgba(232,194,106,.12);border:1px solid rgba(232,194,106,.4);border-radius:999px;padding:3px 12px}
+  .pub2 .status{font-style:italic;color:var(--muted)}
+  .pub2 .sum{font:16px/1.7 Inter,sans-serif;color:var(--muted);margin:0}
   footer{max-width:860px;margin:0 auto;padding:24px;border-top:1px solid var(--line);font:13px Inter,sans-serif;color:var(--muted)}
   @media (max-width:640px){
     header{flex-direction:column;text-align:center;gap:20px}
@@ -71,7 +82,7 @@
   <div class="links">
     <a href="#about">About</a>
     <a href="#news">News</a>
-    <!-- <a href="#publications">Publications</a> -->
+    <a href="#publications">Publications</a>
     <a href="#education">Education</a>
     <a href="cv.pdf">CV</a>
   </div>
@@ -91,7 +102,6 @@
         <a id="mail" href="#">Email</a>
         <a href="https://scholar.google.com/citations?user=e_XfOI4AAAAJ&amp;hl=en">Google Scholar</a>
         <a href="https://www.linkedin.com/in/asmawalblooshi">LinkedIn</a>
-        <a href="https://github.com/asmaalblooshi">GitHub</a>
         <a href="cv.pdf">CV</a>
       </div>
     </div>
@@ -107,22 +117,24 @@
   <section id="news">
     <h2>News</h2>
     <ul class="news">
-      <li><span class="d">Dec 2026</span><span>Defending my M.Sc. thesis at NYU Tandon.</span></li>
       <li><span class="d">Jan 2025</span><span>Started my M.Sc. in Electrical Engineering at NYU Tandon.</span></li>
-      <li><span class="d">Dec 2021</span><span>Graduated with a B.Sc. in Electrical Engineering from UAEU (Dean's List).</span></li>
+      <li><span class="d">Dec 2021</span><span>Graduated with a B.Sc. in Electrical Engineering from UAEU.</span></li>
     </ul>
   </section>
 
-  <!-- PUBLICATIONS: remove the comment markers around this section (and the nav link above) when you have your first paper.
   <section id="publications">
     <h2>Publications</h2>
-    <div class="pub">
-      <div class="t">Paper Title</div>
-      <div class="a"><strong>A. Alblooshi</strong>, Co-author, Co-author</div>
-      <div class="v"><em>Conference or Journal</em>, 2027. <a href="#">[PDF]</a> <a href="#">[Code]</a></div>
+    <div class="pub2">
+      <div class="n">[1]</div>
+      <div>
+        <div class="tags">Safety-Critical Control · Autonomous Vehicles</div>
+        <div class="t">Challenges of Control Barrier Functions for Rear-Wheel-Steered Vehicles</div>
+        <div class="a"><strong>Asma Alblooshi</strong>, Prashanth Krishnamurthy, Farshad Khorrami</div>
+        <div class="meta"><span class="badge">ACC</span><span class="status">Under review · 2027</span></div>
+        <p class="sum">Shows that Control Barrier Function safety filters designed for front-wheel-steered vehicles do not transfer directly to rear-wheel steering, and proposes barrier designs that restore safe behavior.</p>
+      </div>
     </div>
   </section>
-  -->
 
   <section id="education">
     <h2>Education</h2>
@@ -131,6 +143,7 @@
         <div class="t">M.Sc. in Electrical Engineering</div>
         <div class="s">New York University, Tandon School of Engineering, USA</div>
         <div class="s">Thesis: <em>Control Barrier Functions for Safe Navigation of Front-Wheel and Rear-Wheel Steered Bicycle Models</em></div>
+        <div class="s">Advisor: Prof. Farshad Khorrami</div>
       </div>
       <div class="when">2025 – 2026</div>
     </div>
@@ -147,19 +160,20 @@
   <section id="experience">
     <h2>Experience</h2>
     <div class="item">
-      <div><div class="t">Teaching Assistant</div><div class="s">United Arab Emirates University, Electrical Engineering</div></div>
+      <div><div class="t">Teaching Assistant</div><div class="s">United Arab Emirates University, Al Ain, UAE</div></div>
+      <div class="when">Apr 2025 – Present</div>
     </div>
     <div class="item">
-      <div><div class="t">Graduate Electrical Engineer</div><div class="s">Mott MacDonald, Abu Dhabi</div></div>
-      <div class="when">2024</div>
+      <div><div class="t">Graduate Electrical Engineer</div><div class="s">Mott MacDonald, Abu Dhabi, UAE</div></div>
+      <div class="when">Jan 2024 – Dec 2024</div>
     </div>
     <div class="item">
-      <div><div class="t">Junior Electrical Engineer</div><div class="s">El Race Construction</div></div>
-      <div class="when">2023</div>
+      <div><div class="t">Junior Electrical Engineer</div><div class="s">El Race Construction, Abu Dhabi, UAE</div></div>
+      <div class="when">Jul 2023 – Nov 2023</div>
     </div>
     <div class="item">
-      <div><div class="t">Engineering Intern</div><div class="s">ADNOC LNG</div></div>
-      <div class="when">2021</div>
+      <div><div class="t">Engineering Intern</div><div class="s">ADNOC LNG, Abu Dhabi, UAE</div></div>
+      <div class="when">Jun 2021 – Aug 2021</div>
     </div>
   </section>
 
